@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e466-prc-experiment-contract-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e466-prc-experiment-contract-2026-11-28/",
+   "decision_id": "fd_d1bcf767d21b40c3a33c168d",
+   "ip_flagged": 0,
+   "merkle_root": "6ad0cd322db58f1eed882e327909b9969fcb95b95210472841ce31caab42a759",
+   "seal_label": "OMEGA-000000805",
+   "seal_number": 805,
+   "sealed_at": "2026-11-28T19:49:33Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_prc_offline.py: exit 0 \u00b7 }"
+  }
+ }
+}
